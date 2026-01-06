@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<style>
+  .Active{
+        background-color: aqua;
+
+        animation: left .2s linear;
+    }
+    .Active:hover{
+        background-color: red;
+        cursor: pointer;
+    }
+   @keyframes left{
+    0%{
+        transform: translate(-100px);
+    }
+    100%{
+        transform: translate(0px);
+    }
+   }
+    </style>
+<body>
+
+  
+    <input type="text" placeholder="Enter the task">
+    <button>Add</button>
+    <ul>
+    <ol>
+        
+    </ol>
+   <script src="./script.js"></script>
+</body>
+</html>
